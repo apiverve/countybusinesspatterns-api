@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/countybusinesspatterns",
-  "version": "1.2.8",
+  "version": "1.2.9",
   "description": "County Business Patterns is a business statistics API built on the US Census Bureau survey of the same name. Look up a state, county or ZIP code and get its number of business establishments, employees and annual payroll, broken down by industry sector. Paid plans add employment, payroll and average pay per sector and establishment counts by employee size class.",
   "main": "index.js",
   "types": "index.d.ts",
